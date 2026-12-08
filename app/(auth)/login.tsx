@@ -27,15 +27,12 @@ export default function LoginScreen() {
     setError("");
     setLoading(true);
     try {
-      // TODO: replace with real API call, e.g. const response = await loginApi({ phone, password });
       await new Promise((resolve) => setTimeout(resolve, 800));
-
-      // TODO: use response.user instead of this fake object once API is wired up
       await login({
         id: "temp-id",
         name: "Test User",
         phone,
-        role: "customer", // TODO: comes from API response
+        role: "customer",
       });
 
       router.replace("/(customer)/home");

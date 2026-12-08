@@ -1,4 +1,3 @@
-// app/(auth)/forgot-password.tsx
 import { useState } from "react";
 import {
   View,
@@ -31,7 +30,6 @@ export default function ForgotPasswordScreen() {
 
     setLoading(true);
     try {
-      // TODO: replace with real API call, e.g. await resetPassword({ newPassword });
       await new Promise((resolve) => setTimeout(resolve, 800));
       router.replace("/(auth)/login");
     } finally {

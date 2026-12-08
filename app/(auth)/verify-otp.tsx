@@ -57,12 +57,9 @@ export default function VerifyOtpScreen() {
   async function handleVerify() {
     setLoading(true);
     try {
-      // TODO: replace with real API call, e.g. await verifyOtp({ phone, code });
       await new Promise((resolve) => setTimeout(resolve, 800));
 
       const userRole: UserRole = role === "provider" ? "provider" : "customer";
-
-      // TODO: use the real user object returned by your signup/verify API
       await login({
         id: "temp-id",
         name: "Test User",

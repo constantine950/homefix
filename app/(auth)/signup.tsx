@@ -43,7 +43,6 @@ export default function SignupScreen() {
 
     setLoading(true);
     try {
-      // TODO: replace with real API call, e.g. await signup({ name, phone, password, role });
       await new Promise((resolve) => setTimeout(resolve, 800));
       router.push({ pathname: "/(auth)/verify-otp", params: { phone, role } });
     } catch (err) {

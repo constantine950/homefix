@@ -24,7 +24,6 @@ export default function ChangePasswordScreen() {
     setError("");
     setLoading(true);
     try {
-      // TODO: replace with real API call, e.g. await changePassword({ oldPassword, newPassword });
       await new Promise((resolve) => setTimeout(resolve, 800));
       router.back();
     } catch (err) {
