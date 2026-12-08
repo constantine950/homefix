@@ -1,4 +1,3 @@
-// components/ui/Input.tsx
 import { useState } from "react";
 import { View, TextInput, TextInputProps, Pressable } from "react-native";
 import { Feather } from "@expo/vector-icons";
@@ -8,7 +7,11 @@ interface InputProps extends TextInputProps {
   isPassword?: boolean;
 }
 
-export default function Input({ icon, isPassword, ...textInputProps }: InputProps) {
+export default function Input({
+  icon,
+  isPassword,
+  ...textInputProps
+}: InputProps) {
   const [isFocused, setIsFocused] = useState(false);
   const [showPassword, setShowPassword] = useState(false);
 
@@ -36,7 +39,11 @@ export default function Input({ icon, isPassword, ...textInputProps }: InputProp
       />
       {isPassword && (
         <Pressable onPress={() => setShowPassword((v) => !v)}>
-          <Feather name={showPassword ? "eye" : "eye-off"} size={20} color="#9CA3AF" />
+          <Feather
+            name={showPassword ? "eye" : "eye-off"}
+            size={20}
+            color="#9CA3AF"
+          />
         </Pressable>
       )}
     </View>

@@ -1,4 +1,3 @@
-// app/(provider)/gallery/[index].tsx
 import { View, Image, Pressable, Alert } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 import { router, useLocalSearchParams } from "expo-router";
@@ -20,7 +19,6 @@ export default function SinglePictureScreen() {
         style: "destructive",
         onPress: async () => {
           const next = photos.filter((_, i) => i !== photoIndex);
-          // TODO: replace with real API call, e.g. await deleteProofOfWorkPhoto(photoUrl);
           await updateUser({ proofOfWorkUrls: next });
           router.back();
         },

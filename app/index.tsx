@@ -24,10 +24,3 @@ export default function Index() {
     </View>
   );
 }
-
-// app/index.tsx
-// import { Redirect } from "expo-router";
-
-// export default function Index() {
-//   return <Redirect href="/(onboarding)" />;
-// }

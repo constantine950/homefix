@@ -1,4 +1,3 @@
-// app/(provider)/history.tsx
 import { View, Text, FlatList, Image, Pressable } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 import { Feather } from "@expo/vector-icons";
@@ -12,7 +11,6 @@ interface JobHistoryEntry {
   timeLabel: string;
 }
 
-// TODO: replace with a real API call, e.g. useEffect + fetchJobHistory()
 const MOCK_HISTORY: JobHistoryEntry[] = [
   {
     id: "1",

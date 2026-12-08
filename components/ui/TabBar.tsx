@@ -1,4 +1,3 @@
-// components/ui/TabBar.tsx
 import { View, Pressable, Image, ImageSourcePropType } from "react-native";
 import { usePathname, router } from "expo-router";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
@@ -35,7 +34,7 @@ const ICONS: Record<TabKey, TabConfig> = {
 
 interface TabItem {
   key: TabKey;
-  path: string; // full, group-qualified path, e.g. "/(customer)/home"
+  path: string;
 }
 
 interface Props {
@@ -63,8 +62,6 @@ export default function TabBar({ tabs }: Props) {
     >
       {tabs.map((tab) => {
         const icons = ICONS[tab.key];
-        // pathname from usePathname() never includes the group segment,
-        // so compare against just the last path segment instead.
         const segment = tab.path.split("/").pop();
         const isFocused = pathname.endsWith(`/${segment}`);
         const iconSource = isFocused ? icons.active : icons.inactive;

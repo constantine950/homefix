@@ -6,7 +6,6 @@ import { Feather } from "@expo/vector-icons";
 import ProviderCard from "../../../components/ProviderCard";
 import { Provider } from "../../../lib/types";
 
-// TODO: replace with a real API call, e.g. useEffect + fetchProvidersByCategory(slug)
 const MOCK_PROVIDERS: Provider[] = [
   {
     id: "1",

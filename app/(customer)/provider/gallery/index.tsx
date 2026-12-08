@@ -3,7 +3,6 @@ import { SafeAreaView } from "react-native-safe-area-context";
 import { router } from "expo-router";
 import { Feather } from "@expo/vector-icons";
 
-// TODO: this should come from the actual provider fetched by id, not hardcoded
 const PROOF_OF_WORK_URLS = [
   "https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=300",
   "https://images.unsplash.com/photo-1522771930-78848d9293e8?w=300",

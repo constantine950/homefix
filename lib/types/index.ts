@@ -48,5 +48,5 @@ export interface HistoryEntry {
   providerAvatarUrl: string;
   profession: string;
   isAvailable: boolean;
-  contactedLabel: string; // e.g. "32 secs ago", "1 week ago"
+  contactedLabel: string;
 }

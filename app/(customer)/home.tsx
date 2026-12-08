@@ -16,7 +16,6 @@ import ProviderCard from "../../components/ProviderCard";
 import { useAuth } from "../../lib/context/AuthContext";
 import { Category, Provider } from "../../lib/types";
 
-// TODO: replace with a real API call, e.g. useEffect + fetchCategories()
 const CATEGORIES: Category[] = [
   {
     slug: "cleaners",
@@ -50,7 +49,6 @@ const CATEGORIES: Category[] = [
   },
 ];
 
-// TODO: replace with a real API call, e.g. useEffect + fetchNearbyProviders()
 const NEARBY_PROVIDERS: Provider[] = [
   {
     id: "1",

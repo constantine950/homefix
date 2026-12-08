@@ -1,4 +1,3 @@
-// app/(provider)/setup/availability.tsx
 import { useState } from "react";
 import {
   View,
@@ -52,7 +51,6 @@ export default function AvailabilityScreen() {
   async function handleNext() {
     setLoading(true);
     try {
-      // TODO: replace with real API call, e.g. await updateProviderProfile({...})
       await new Promise((resolve) => setTimeout(resolve, 600));
 
       await updateUser({
@@ -61,7 +59,7 @@ export default function AvailabilityScreen() {
         availableDays: selectedDays,
         phone,
         whatsapp: useAsWhatsapp ? phone : whatsapp,
-        isAvailable: false, // starts unavailable until they explicitly go available
+        isAvailable: false,
       });
 
       router.push("/(provider)/setup/proof-of-work");

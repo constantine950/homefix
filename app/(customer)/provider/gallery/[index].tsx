@@ -4,7 +4,6 @@ import { router, useLocalSearchParams } from "expo-router";
 import { Feather } from "@expo/vector-icons";
 import { Image } from "react-native";
 
-// TODO: same mock data as gallery/index.tsx — replace both with a real fetch
 const PROOF_OF_WORK_URLS = [
   "https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=300",
   "https://images.unsplash.com/photo-1522771930-78848d9293e8?w=300",

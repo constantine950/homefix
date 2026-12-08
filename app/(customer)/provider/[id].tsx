@@ -12,7 +12,6 @@ import { router, useLocalSearchParams } from "expo-router";
 import { Feather } from "@expo/vector-icons";
 import { Provider } from "../../../lib/types";
 
-// TODO: replace with a real API call, e.g. useEffect + fetchProviderById(id)
 const MOCK_PROVIDER: Provider = {
   id: "1",
   name: "Goodluck Isaiah",

@@ -5,7 +5,6 @@ import { Feather } from "@expo/vector-icons";
 import CategoryCard from "../../components/CategoryCard";
 import { Category } from "../../lib/types";
 
-// TODO: replace with a real API call, e.g. useEffect + fetchAllCategories()
 const ALL_CATEGORIES: Category[] = [
   {
     slug: "cleaners",

@@ -1,4 +1,3 @@
-// app/(customer)/_layout.tsx
 import { Stack, usePathname } from "expo-router";
 import { View } from "react-native";
 import TabBar from "../../components/ui/TabBar";

@@ -3,7 +3,6 @@ import { SafeAreaView } from "react-native-safe-area-context";
 import { Feather } from "@expo/vector-icons";
 import { HistoryEntry } from "../../lib/types";
 
-// TODO: replace with a real API call, e.g. useEffect + fetchContactHistory()
 const MOCK_HISTORY: HistoryEntry[] = [
   {
     id: "1",

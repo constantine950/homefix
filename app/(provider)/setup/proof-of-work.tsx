@@ -1,4 +1,3 @@
-// app/(provider)/setup/proof-of-work.tsx
 import { useState } from "react";
 import { View, Text, Pressable, Image, ScrollView, Alert } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
@@ -39,7 +38,6 @@ export default function ProofOfWorkScreen() {
   async function handleFinish() {
     setLoading(true);
     try {
-      // TODO: replace with real API call, e.g. await uploadProofOfWork(photos);
       await new Promise((resolve) => setTimeout(resolve, 800));
       await updateUser({ proofOfWorkUrls: photos });
       router.replace("/(provider)/home");

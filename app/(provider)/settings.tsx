@@ -1,4 +1,3 @@
-// app/(provider)/settings.tsx
 import { View, Text, Pressable, ScrollView, Alert } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 import { router } from "expo-router";

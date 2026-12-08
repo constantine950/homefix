@@ -20,7 +20,6 @@ export default function ProviderHomeScreen() {
           text: "Continue",
           onPress: async () => {
             await updateUser({ isAvailable: nextState });
-            // TODO: replace with real API call, e.g. await updateAvailability(nextState);
           },
         },
       ],

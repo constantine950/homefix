@@ -29,7 +29,6 @@ export default function ProviderProfileScreen() {
           text: "Continue",
           onPress: async () => {
             await updateUser({ isAvailable: next });
-            // TODO: replace with real API call, e.g. await updateAvailability(next);
           },
         },
       ],
@@ -58,7 +57,6 @@ export default function ProviderProfileScreen() {
       try {
         const newUris = result.assets.map((asset) => asset.uri);
         const existing = user?.proofOfWorkUrls ?? [];
-        // TODO: replace with real API call, e.g. await uploadProofOfWork(newUris);
         await updateUser({ proofOfWorkUrls: [...existing, ...newUris] });
       } finally {
         setUploading(false);

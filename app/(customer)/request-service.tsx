@@ -1,4 +1,3 @@
-// app/(customer)/request-service.tsx
 import { useState } from "react";
 import {
   View,
@@ -33,8 +32,6 @@ export default function RequestServiceScreen() {
   async function handleSubmit() {
     setLoading(true);
     try {
-      // TODO: replace with real API call, e.g.
-      // await createServiceRequest({ category: selectedCategory, description });
       await new Promise((resolve) => setTimeout(resolve, 800));
       router.back();
     } finally {

@@ -1,4 +1,3 @@
-// app/(provider)/gallery/index.tsx
 import { View, Text, Pressable, FlatList, Image, Alert } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 import { router } from "expo-router";
@@ -16,7 +15,6 @@ export default function ProofOfWorkGalleryScreen() {
         text: "Delete",
         style: "destructive",
         onPress: async () => {
-          // TODO: replace with real API call, e.g. await deleteAllProofOfWork();
           await updateUser({ proofOfWorkUrls: [] });
         },
       },
